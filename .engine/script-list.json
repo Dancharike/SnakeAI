@@ -1,0 +1,22 @@
+[
+  {
+    "name": "BootObject",
+    "path": "assets/objects/BootObject.ts"
+  },
+  {
+    "name": "FoodObject",
+    "path": "assets/objects/FoodObject.ts"
+  },
+  {
+    "name": "GridObject",
+    "path": "assets/objects/GridObject.ts"
+  },
+  {
+    "name": "RendererObject",
+    "path": "assets/objects/RendererObject.ts"
+  },
+  {
+    "name": "SnakeObject",
+    "path": "assets/objects/SnakeObject.ts"
+  }
+]

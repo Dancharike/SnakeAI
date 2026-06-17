@@ -1,0 +1,25 @@
+{
+  "extends": "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/tsconfig.json",
+  "compilerOptions": {
+    "typeRoots": [
+      "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/node_modules/@types",
+      "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/node_modules"
+    ],
+    "paths": {
+      "@engine": [
+        "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/src/index.ts"
+      ],
+      "@engine/*": [
+        "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/src/*"
+      ]
+    }
+  },
+  "include": [
+    "./**/*",
+    "../assets/**/*",
+    "C:/Users/Denis/programming/VSCodeProjects/TemplateEngine/src/**/*"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

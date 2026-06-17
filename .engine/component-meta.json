@@ -1,0 +1,97 @@
+[
+  {
+    "typeName": "LOD",
+    "displayName": "LOD",
+    "fields": [
+      {
+        "name": "radius",
+        "type": "number",
+        "label": "Radius",
+        "default": 0.1,
+        "min": 0,
+        "step": 0.05
+      }
+    ],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "MeshCollider",
+    "displayName": "Mesh Collider",
+    "fields": [],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "MeshRenderer",
+    "displayName": "Mesh Renderer",
+    "fields": [],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "ParticleEmitter",
+    "displayName": "Particle Emitter",
+    "fields": [],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "ShadowCaster",
+    "displayName": "Shadow Caster",
+    "fields": [],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "ShapeCollider",
+    "displayName": "Shape Collider",
+    "fields": [
+      {
+        "name": "shape",
+        "type": "enum",
+        "label": "Shape",
+        "default": "Box",
+        "options": [
+          "Box",
+          "Sphere",
+          "Capsule",
+          "Cylinder"
+        ]
+      },
+      {
+        "name": "sizeX",
+        "type": "number",
+        "label": "Size X",
+        "default": 0.5,
+        "min": 0,
+        "step": 0.1
+      },
+      {
+        "name": "sizeY",
+        "type": "number",
+        "label": "Size Y",
+        "default": 0.5,
+        "min": 0,
+        "step": 0.1
+      },
+      {
+        "name": "sizeZ",
+        "type": "number",
+        "label": "Size Z",
+        "default": 0.5,
+        "min": 0,
+        "step": 0.1
+      }
+    ],
+    "isBuiltIn": true
+  },
+  {
+    "typeName": "ConsoleComponent",
+    "displayName": "Console Component",
+    "fields": [
+      {
+        "name": "action",
+        "type": "string",
+        "label": "Action",
+        "default": "toggle_console"
+      }
+    ],
+    "isBuiltIn": false
+  }
+]

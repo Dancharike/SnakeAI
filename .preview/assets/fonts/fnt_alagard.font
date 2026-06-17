@@ -1,0 +1,10 @@
+{
+  "family": "Alagard",
+  "size": 48,
+  "ranges": [
+    {
+      "from": 32,
+      "to": 127
+    }
+  ]
+}

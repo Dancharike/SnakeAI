@@ -1,0 +1,168 @@
+{
+  "name": "SnakeAI",
+  "version": "0.1.0",
+  "mode": "2D",
+  "startScene": "MainScene",
+  "scenes": [
+    "assets/scenes/MainScene.scene"
+  ],
+  "renderPasses": [
+    "GeometryPass",
+    "ParticlePass"
+  ],
+  "assets": {
+    "cubemaps": [],
+    "audio": [],
+    "textures": [],
+    "fonts": [
+      {
+        "uuid": "0ec06658-8515-4b1a-ac61-074fea97c776",
+        "name": "fnt_alagard",
+        "path": "assets/fonts/fnt_alagard.font"
+      }
+    ],
+    "meshes": [],
+    "texts": [],
+    "materials": [],
+    "scripts": [
+      {
+        "uuid": "6b50ac47-a0f1-430e-b0df-b2682176d2b4",
+        "name": "CellType",
+        "path": "assets/scripts/CellType.ts"
+      },
+      {
+        "uuid": "2ab4008b-0781-4d34-87d4-53e59b5f48eb",
+        "name": "ConsoleComponent",
+        "path": "assets/scripts/components/ConsoleComponent.ts"
+      },
+      {
+        "uuid": "b0341633-386e-46cd-83a0-11e9c4d53c94",
+        "name": "G",
+        "path": "assets/scripts/G.ts"
+      },
+      {
+        "uuid": "c06163e8-f08a-4cb4-87f8-08521e0c5875",
+        "name": "IGridPos",
+        "path": "assets/scripts/IGridPos.ts"
+      },
+      {
+        "uuid": "e09118e8-e1c8-4226-b603-d75da3662b46",
+        "name": "Pathfinder",
+        "path": "assets/scripts/Pathfinder.ts"
+      },
+      {
+        "uuid": "5e7ecf99-f195-4cc3-bb6f-893265833955",
+        "name": "ConsoleSettings",
+        "path": "assets/scripts/settings/ConsoleSettings.ts"
+      },
+      {
+        "uuid": "fb83443e-b740-433e-aeb3-5cf0cedd54ee",
+        "name": "BootObject",
+        "path": "assets/objects/BootObject.ts"
+      },
+      {
+        "uuid": "a1491bba-b96a-4dd3-a078-f37820655880",
+        "name": "FoodObject",
+        "path": "assets/objects/FoodObject.ts"
+      },
+      {
+        "uuid": "09934209-a97f-4c81-aab0-2bdf43172c51",
+        "name": "GridObject",
+        "path": "assets/objects/GridObject.ts"
+      },
+      {
+        "uuid": "a678651a-c36c-4cc4-9f6c-70c5ee920136",
+        "name": "RendererObject",
+        "path": "assets/objects/RendererObject.ts"
+      },
+      {
+        "uuid": "2cc19ee5-e699-4582-85d2-1e35820650e7",
+        "name": "SnakeObject",
+        "path": "assets/objects/SnakeObject.ts"
+      }
+    ]
+  },
+  "inputMaps": [
+    {
+      "name": "Game",
+      "actions": [
+        {
+          "name": "toggle_console",
+          "bindings": [
+            {
+              "key": "Backquote"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "macrosMaps": [
+    {
+      "name": "Game",
+      "macros": [
+        {
+          "name": "GRID_SIZE",
+          "value": 16
+        }
+      ]
+    }
+  ],
+  "collisionLayers": [
+    {
+      "name": "Default",
+      "collidesWith": [
+        "Player",
+        "Static",
+        "Enemy",
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Player",
+      "collidesWith": [
+        "Default",
+        "Static",
+        "Enemy",
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Enemy",
+      "collidesWith": [
+        "Default",
+        "Player",
+        "Static",
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Static",
+      "collidesWith": [
+        "Default",
+        "Player",
+        "Enemy",
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Dynamic",
+      "collidesWith": [
+        "Default",
+        "Player",
+        "Enemy",
+        "Static",
+        "Dynamic"
+      ]
+    },
+    {
+      "name": "Trigger",
+      "collidesWith": [
+        "Default",
+        "Player",
+        "Enemy",
+        "Dynamic"
+      ]
+    }
+  ]
+}
